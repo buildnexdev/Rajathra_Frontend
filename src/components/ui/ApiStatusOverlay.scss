@@ -1,0 +1,157 @@
+.api-status-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100000;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+}
+
+.api-status-backdrop {
+  position: absolute;
+  inset: 0;
+  border: 0;
+  background: rgba(11, 31, 58, 0.45);
+  backdrop-filter: blur(4px);
+  cursor: pointer;
+}
+
+.api-status-card {
+  position: relative;
+  z-index: 1;
+  width: min(420px, 100%);
+  padding: 1.5rem 1.35rem 1.25rem;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 24px 50px rgba(11, 31, 58, 0.28);
+  text-align: center;
+  animation: api-status-pop 0.35s ease;
+}
+
+.api-status-close {
+  position: absolute;
+  top: 0.65rem;
+  right: 0.65rem;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 999px;
+  background: #f1f5f9;
+  color: #475569;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.api-status-visual {
+  position: relative;
+  width: 96px;
+  height: 96px;
+  margin: 0.2rem auto 1rem;
+  display: grid;
+  place-items: center;
+}
+
+.api-status-pulse {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: rgba(214, 180, 90, 0.2);
+  animation: api-status-pulse 1.6s ease-out infinite;
+}
+
+.api-status-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  background: linear-gradient(145deg, #0b1f3a, #16325a);
+  border: 1px solid rgba(214, 180, 90, 0.5);
+  z-index: 1;
+}
+
+.api-status-code {
+  position: absolute;
+  bottom: -0.15rem;
+  z-index: 2;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #0b1f3a;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 999px;
+  padding: 0.15rem 0.55rem;
+}
+
+.api-status-card h2 {
+  margin: 0 0 0.35rem;
+  font-size: 1.2rem;
+  color: #0b1f3a;
+}
+
+.api-status-card p {
+  margin: 0 0 1.1rem;
+  color: #778399;
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+.api-status-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  justify-content: center;
+}
+
+.api-status-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  padding: 0.45rem 0.95rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  color: #14243a;
+}
+
+.api-status-btn.primary {
+  background: #d6b45a;
+  border-color: #d6b45a;
+  color: #0b1f3a;
+}
+
+.api-status-btn.navy {
+  background: #0b1f3a;
+  border-color: #0b1f3a;
+  color: #fff;
+}
+
+.api-status-card.is-danger .api-status-icon {
+  background: linear-gradient(145deg, #7f1d1d, #dc2626);
+}
+
+.api-status-card.is-warn .api-status-icon {
+  background: linear-gradient(145deg, #9a3412, #f59e0b);
+}
+
+.api-status-card.is-info .api-status-icon {
+  background: linear-gradient(145deg, #1e3a8a, #3b82f6);
+}
+
+@keyframes api-status-pop {
+  from { opacity: 0; transform: translateY(10px) scale(0.96); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes api-status-pulse {
+  0% { transform: scale(0.75); opacity: 0.7; }
+  70% { transform: scale(1.25); opacity: 0; }
+  100% { opacity: 0; }
+}

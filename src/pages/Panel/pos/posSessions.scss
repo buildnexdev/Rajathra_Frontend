@@ -1,0 +1,69 @@
+.pos-sessions-page .ops-panel {
+  overflow: visible;
+}
+
+.pos-session-table {
+  min-width: 1180px;
+}
+
+.pos-session-table td,
+.pos-session-table th {
+  white-space: nowrap;
+}
+
+.pos-session-table .is-short {
+  color: #b91c1c;
+  font-weight: 700;
+}
+
+.pos-session-note {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.8rem;
+}
+
+.pos-session-recon {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.45rem;
+}
+
+.pos-session-recon div,
+.pos-session-bill {
+  border: 1px solid #e8ecf4;
+  border-radius: 10px;
+  padding: 0.5rem 0.6rem;
+  background: #f8fafc;
+}
+
+.pos-session-recon span,
+.pos-session-bill span {
+  display: block;
+  color: #64748b;
+  font-size: 0.72rem;
+}
+
+.pos-session-recon strong,
+.pos-session-bill strong {
+  color: #091f44;
+  font-size: 0.86rem;
+}
+
+.pos-session-sub {
+  margin: 0.2rem 0 0;
+  color: #091f44;
+  font-size: 0.9rem;
+}
+
+.pos-session-bill {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  background: #fff;
+}
+
+@media (max-width: 700px) {
+  .pos-session-recon {
+    grid-template-columns: 1fr;
+  }
+}

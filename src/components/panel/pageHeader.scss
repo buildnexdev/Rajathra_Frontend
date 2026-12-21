@@ -1,0 +1,984 @@
+/* Brand tokens — Rajathra header standard */
+:root {
+  --ph-navy: #0b1f3a;
+  --ph-gold: #d6b45a;
+  --ph-white: #ffffff;
+  --ph-bg: #f3f6fa;
+  --ph-border: #e5e7eb;
+  --ph-ink: #14243a;
+  --ph-muted: #778399;
+  --ph-z: 28;
+}
+
+/* —— Reusable PageHeader — Loyalty Points single-row standard —— */
+.panel-page-header {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 0.75rem;
+  margin: 0;
+  padding: 0.55rem 1rem;
+  border: 0;
+  border-bottom: 1px solid var(--ph-border);
+  border-radius: 0;
+  background: var(--ph-white);
+  box-shadow: 0 1px 0 rgba(15, 23, 42, 0.02);
+  position: sticky;
+  top: 0;
+  z-index: var(--ph-z);
+  width: 100%;
+  min-height: 56px;
+  box-sizing: border-box;
+}
+
+.panel-page-header-left {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-width: 0;
+  flex: 0 1 auto;
+}
+
+.panel-page-header-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  color: var(--ph-gold);
+  background: linear-gradient(145deg, var(--ph-navy), #16325a);
+  border: 1px solid rgba(214, 180, 90, 0.45);
+}
+
+.panel-page-header-icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.panel-page-header-copy {
+  min-width: 0;
+}
+
+.panel-page-header-copy h1 {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.2;
+  font-weight: 700;
+  color: var(--ph-ink);
+  white-space: nowrap;
+}
+
+.panel-page-header-sub {
+  margin: 0.08rem 0 0;
+  color: var(--ph-muted);
+  font-size: 0.74rem;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: min(42ch, 36vw);
+}
+
+.panel-page-header-sub strong {
+  color: var(--ph-ink);
+  font-weight: 700;
+}
+
+.panel-page-header-actions {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.35rem;
+  margin-left: auto;
+  min-width: 0;
+  flex: 1 1 auto;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+.panel-page-header-actions::before {
+  content: '';
+  flex: 1 0 0px;
+  min-width: 0;
+}
+
+.panel-page-header-actions > * {
+  flex-shrink: 0;
+}
+
+/* Date condition control */
+.panel-date-period {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  flex-shrink: 0;
+}
+
+.panel-date-period-select {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  border: 1px solid var(--ph-border);
+  border-radius: 999px;
+  padding: 0.28rem 0.55rem 0.28rem 0.65rem;
+  background: var(--ph-white);
+  color: var(--ph-muted);
+}
+
+.panel-date-period-select select,
+.panel-page-header-period {
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: var(--ph-ink);
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  max-width: 9.5rem;
+}
+
+.panel-page-header-date {
+  border: 1px solid var(--ph-border);
+  border-radius: 999px;
+  padding: 0.28rem 0.55rem;
+  background: var(--ph-white);
+  color: var(--ph-ink);
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.panel-page-header-search {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-width: 180px;
+  max-width: 260px;
+  border: 1px solid var(--ph-border);
+  border-radius: 999px;
+  padding: 0.32rem 0.7rem;
+  background: var(--ph-white);
+  color: var(--ph-muted);
+}
+
+.panel-page-header-search input {
+  border: 0;
+  outline: none;
+  width: 100%;
+  font-size: 0.8rem;
+  background: transparent;
+  color: var(--ph-ink);
+}
+
+.panel-page-header-select {
+  appearance: none;
+  border: 1px solid var(--ph-border);
+  border-radius: 999px;
+  padding: 0.34rem 1.85rem 0.34rem 0.75rem;
+  background: var(--ph-white) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23778399' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 0.65rem center;
+  color: var(--ph-ink);
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  max-width: 11rem;
+}
+
+.panel-page-header-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  border: 1px solid var(--ph-border);
+  border-radius: 999px;
+  padding: 0.34rem 0.75rem;
+  background: var(--ph-white);
+  color: var(--ph-ink);
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.panel-page-header-btn:hover,
+.panel-page-header-btn.is-active {
+  border-color: var(--ph-navy);
+  background: #f8fafc;
+}
+
+.panel-page-header-add {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  border: 0;
+  border-radius: 999px;
+  padding: 0.36rem 0.85rem;
+  background: var(--ph-navy);
+  color: var(--ph-white);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.panel-page-header-add:hover {
+  background: #142f52;
+}
+
+.panel-page-header-export {
+  position: relative;
+}
+
+.panel-page-header-export-menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  min-width: 150px;
+  background: var(--ph-white);
+  border: 1px solid var(--ph-border);
+  border-radius: 12px;
+  box-shadow: 0 12px 28px rgba(11, 31, 58, 0.12);
+  padding: 0.35rem;
+  z-index: 40;
+  display: grid;
+  gap: 0.15rem;
+}
+
+.panel-page-header-export-menu button {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  border: 0;
+  background: transparent;
+  padding: 0.45rem 0.55rem;
+  border-radius: 8px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ph-ink);
+  cursor: pointer;
+  text-align: left;
+}
+
+.panel-page-header-export-menu button:hover {
+  background: #f3f6fa;
+}
+
+@media (max-width: 900px) {
+  .panel-page-header {
+    flex-wrap: wrap;
+    min-height: 0;
+    padding: 0.5rem 0.75rem;
+  }
+
+  .panel-page-header-left {
+    flex: 1 1 auto;
+  }
+
+  .panel-page-header-actions {
+    flex: 1 1 100%;
+    margin-left: 0;
+    overflow-x: auto;
+  }
+
+  .panel-page-header-actions::before {
+    display: none;
+  }
+
+  .panel-page-header-search {
+    min-width: 140px;
+    max-width: 220px;
+  }
+
+  .panel-page-header-sub {
+    max-width: 55vw;
+  }
+}
+
+@media (min-width: 901px) {
+  .panel-page-header {
+    flex-wrap: nowrap;
+  }
+}
+
+/* Legacy alias — same visual language as Stock Transfer */
+.panel-list-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 0.75rem;
+  margin: 0;
+  padding: 0.65rem 1rem;
+  border: 0;
+  border-bottom: 1px solid var(--ph-border);
+  border-radius: 0;
+  background: var(--ph-white);
+  box-shadow: none;
+  position: sticky;
+  top: 0;
+  z-index: var(--ph-z);
+  width: 100%;
+}
+
+.panel-list-hero {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-width: 0;
+}
+
+.panel-list-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  color: var(--ph-gold);
+  background: linear-gradient(145deg, var(--ph-navy), #16325a);
+  border: 1px solid rgba(214, 180, 90, 0.45);
+  flex-shrink: 0;
+}
+
+.panel-list-hero h1 {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.2;
+  color: var(--ph-ink);
+}
+
+.panel-list-hero p {
+  margin: 0.08rem 0 0;
+  color: var(--ph-muted);
+  font-size: 0.74rem;
+  font-weight: 600;
+}
+
+.panel-list-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.35rem;
+  margin-left: auto;
+}
+
+.panel-list-search {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-width: 180px;
+  border: 1px solid #e2e8f0;
+  border-radius: 999px;
+  padding: 0.28rem 0.65rem;
+  background: #fff;
+}
+
+.panel-list-search input {
+  border: 0;
+  outline: none;
+  width: 100%;
+  font-size: 0.78rem;
+  background: transparent;
+}
+
+.panel-list-add {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
+  border: 0;
+  border-radius: 999px;
+  padding: 0.36rem 0.85rem;
+  background: var(--ph-navy);
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* Shared listing header sits directly on the page content */
+.panel-content .roles-panel,
+.panel-content .loc-panel,
+.panel-content .ptype-panel,
+.panel-content .cst-panel,
+.panel-content .spr-panel,
+.panel-content .staff-panel,
+.panel-content .access-panel,
+.panel-content .cat-panel,
+.panel-content .stk-panel,
+.panel-content .ord-panel,
+.panel-content .ops-panel,
+.panel-content .rs-panel,
+.panel-content .otk-panel,
+.panel-content .pos-main,
+.panel-content .fn-page,
+.panel-content .sec-page {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  overflow: visible;
+  border-radius: 0;
+}
+
+.panel-content .dash-page {
+  overflow: visible;
+}
+
+/* Sticky module headers — flush edge-to-edge, no card gaps */
+.panel-content .roles-toolbar,
+.panel-content .loc-toolbar,
+.panel-content .ptype-toolbar,
+.panel-content .cst-toolbar,
+.panel-content .spr-toolbar,
+.panel-content .staff-toolbar,
+.panel-content .access-toolbar,
+.panel-content .cat-toolbar,
+.panel-content .stk-toolbar,
+.panel-content .ord-toolbar,
+.panel-content .ops-toolbar,
+.panel-content .rs-header,
+.panel-content .otk-toolbar,
+.panel-content .pos-topbar,
+.panel-content .channel-hero,
+.panel-content .fn-hero,
+.panel-content .sec-hero,
+.panel-content .dash-hero,
+.panel-content .panel-page-header,
+.panel-content .panel-list-head {
+  position: sticky;
+  top: 0;
+  z-index: var(--ph-z);
+  margin: 0 !important;
+  padding: 0.65rem 1rem;
+  border: 0 !important;
+  border-bottom: 1px solid var(--ph-border) !important;
+  border-radius: 0 !important;
+  background: var(--ph-white);
+  box-shadow: none !important;
+  width: 100%;
+  max-width: none;
+  box-sizing: border-box;
+  flex: 0 0 auto !important;
+}
+
+/* Content under headers: no top gap, flush join */
+.panel-content .roles-grid,
+.panel-content .loc-table-wrap,
+.panel-content .loc-grid,
+.panel-content .ptype-table-wrap,
+.panel-content .ptype-grid,
+.panel-content .cst-table-wrap,
+.panel-content .cst-grid,
+.panel-content .spr-table-wrap,
+.panel-content .spr-grid,
+.panel-content .staff-list-card,
+.panel-content .access-table-wrap,
+.panel-content .cat-table-wrap,
+.panel-content .stk-table-wrap,
+.panel-content .stk-grid,
+.panel-content .stk-summary,
+.panel-content .ord-stats,
+.panel-content .ord-table-wrap,
+.panel-content .ops-summary,
+.panel-content .ops-table-wrap,
+.panel-content .rs-body,
+.panel-content .otk-presets,
+.panel-content .otk-list-wrap,
+.panel-content .pos-body,
+.panel-content .access-panel > .p-10,
+.panel-content .staff-panel > .p-10 {
+  margin-top: 0 !important;
+  border-radius: 0 !important;
+}
+
+.panel-content .channel-hero {
+  margin-bottom: 0;
+  border-radius: 0 !important;
+}
+
+.panel-content .roles-hero,
+.panel-content .loc-hero,
+.panel-content .ptype-hero,
+.panel-content .cst-hero,
+.panel-content .spr-hero,
+.panel-content .staff-hero,
+.panel-content .access-hero,
+.panel-content .cat-hero,
+.panel-content .stk-hero,
+.panel-content .ord-hero,
+.panel-content .ops-hero,
+.panel-content .rs-header-left,
+.panel-content .otk-hero,
+.panel-content .pos-brand,
+.panel-content .channel-hero-main {
+  gap: 0.45rem;
+}
+
+.panel-content .roles-hero-icon,
+.panel-content .loc-hero-icon,
+.panel-content .ptype-hero-icon,
+.panel-content .cst-hero-icon,
+.panel-content .spr-hero-icon,
+.panel-content .staff-hero-icon,
+.panel-content .access-hero-icon,
+.panel-content .cat-hero-icon,
+.panel-content .stk-hero-icon,
+.panel-content .ord-hero-icon,
+.panel-content .ops-hero-icon,
+.panel-content .rs-header-icon,
+.panel-content .otk-hero-icon,
+.panel-content .pos-brand-mark,
+.panel-content .channel-hero-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+.panel-content .roles-hero-icon svg,
+.panel-content .loc-hero-icon svg,
+.panel-content .ptype-hero-icon svg,
+.panel-content .cst-hero-icon svg,
+.panel-content .spr-hero-icon svg,
+.panel-content .staff-hero-icon svg,
+.panel-content .access-hero-icon svg,
+.panel-content .cat-hero-icon svg,
+.panel-content .stk-hero-icon svg,
+.panel-content .ord-hero-icon svg,
+.panel-content .ops-hero-icon svg,
+.panel-content .rs-header-icon svg,
+.panel-content .otk-hero-icon svg,
+.panel-content .pos-brand-mark svg,
+.panel-content .channel-hero-icon svg,
+.panel-content .panel-list-icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.panel-content .roles-hero h1,
+.panel-content .loc-hero h1,
+.panel-content .ptype-hero h1,
+.panel-content .cst-hero h1,
+.panel-content .spr-hero h1,
+.panel-content .staff-hero h1,
+.panel-content .access-hero h1,
+.panel-content .cat-hero h1,
+.panel-content .stk-hero h1,
+.panel-content .ord-hero h1,
+.panel-content .ops-toolbar h1,
+.panel-content .rs-header-title,
+.panel-content .otk-hero h1,
+.panel-content .pos-brand h1,
+.panel-content .channel-hero h1 {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.15;
+  font-weight: 700;
+}
+
+.panel-content .roles-hero p,
+.panel-content .loc-hero p,
+.panel-content .ptype-hero p,
+.panel-content .cst-hero p,
+.panel-content .spr-hero p,
+.panel-content .staff-hero p,
+.panel-content .access-hero p,
+.panel-content .cat-hero p,
+.panel-content .stk-hero p,
+.panel-content .ord-hero p,
+.panel-content .ops-toolbar p,
+.panel-content .rs-header-note,
+.panel-content .otk-hero p,
+.panel-content .pos-brand p,
+.panel-content .channel-hero p {
+  margin: 0.05rem 0 0;
+  color: #64748b;
+  font-size: 0.72rem;
+}
+
+.panel-content .staff-list-card,
+.panel-content .roles-grid,
+.panel-content .roles-loading,
+.panel-content .loc-table-wrap,
+.panel-content .loc-grid,
+.panel-content .loc-loading,
+.panel-content .ptype-table-wrap,
+.panel-content .ptype-grid,
+.panel-content .ptype-loading,
+.panel-content .cst-table-wrap,
+.panel-content .cst-grid,
+.panel-content .cst-loading,
+.panel-content .spr-table-wrap,
+.panel-content .spr-grid,
+.panel-content .spr-loading,
+.panel-content .staff-panel > .p-10,
+.panel-content .access-panel > .p-10,
+.panel-content .access-table-wrap,
+.panel-content .access-empty,
+.panel-content .cat-table-wrap,
+.panel-content .cat-grid,
+.panel-content .cat-loading,
+.panel-content .stk-loading,
+.panel-content .stk-empty,
+.panel-content .ord-loading,
+.panel-content .ord-form-page > form,
+.panel-content .ops-settings,
+.panel-content .ops-panel > .flex,
+.panel-content .rs-body,
+.panel-content .otk-loading,
+.panel-content .otk-empty,
+.panel-content .otk-body,
+.panel-content .pos-body {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-top: 0;
+  border-radius: 0 0 14px 14px;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.04);
+}
+
+.panel-content .ord-form-page > form {
+  padding: 1rem 1.1rem 1.2rem;
+}
+
+.panel-content .stk-toolbar {
+  flex-wrap: nowrap;
+}
+
+.panel-content .stk-search {
+  margin-left: auto;
+  min-width: 180px;
+}
+
+.panel-content .pos-topbar {
+  flex-wrap: nowrap;
+}
+
+.panel-content .pos-brand {
+  flex: 0 0 auto;
+}
+
+.panel-content .pos-brand h1,
+.panel-content .pos-brand p {
+  white-space: nowrap;
+}
+
+.panel-content .pos-top-actions {
+  flex-wrap: nowrap;
+  min-width: 0;
+  margin-left: auto;
+}
+
+.panel-content .pos-topbar .panel-list-search {
+  min-width: 108px;
+  max-width: 148px;
+}
+
+.panel-content .pos-chip {
+  padding: 0.3rem 0.52rem;
+  font-size: 0.72rem;
+}
+
+.panel-content .ord-stats,
+.panel-content .stk-summary,
+.panel-content .ops-summary,
+.panel-content .otk-presets {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-top: 0;
+  border-bottom: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.panel-content .ord-table-wrap,
+.panel-content .stk-table-wrap,
+.panel-content .stk-grid,
+.panel-content .ops-table-wrap,
+.panel-content .otk-list-wrap {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-top: 0;
+  border-radius: 0 0 14px 14px;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.04);
+}
+
+.panel-content .staff-list-card .staff-table-wrap,
+.panel-content .staff-list-card .staff-grid,
+.panel-content .staff-list-card .staff-table-footer,
+.panel-content .staff-list-card .staff-loading {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.panel-content .stk-panel > .stk-loading,
+.panel-content .stk-panel > .stk-empty,
+.panel-content .ord-panel > .ord-loading {
+  margin-top: 0;
+}
+
+.panel-content .stk-hero {
+  flex: 0 0 auto;
+  max-width: none;
+}
+
+.panel-content .stk-hero h1,
+.panel-content .stk-hero p {
+  white-space: nowrap;
+}
+
+.panel-content .stk-panel > .stk-summary {
+  order: 0;
+  flex: 0 0 auto;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  padding: 0.4rem 0.7rem 0.35rem;
+}
+
+.panel-content .stk-reports {
+  background: #fff;
+  border-left: 1px solid #e2e8f0;
+  border-right: 1px solid #e2e8f0;
+  border-radius: 0;
+}
+
+.panel-content .ops-summary {
+  padding: 0.4rem 0.7rem 0.3rem;
+}
+
+.panel-content .ord-stats {
+  padding: 0.4rem 0.7rem 0.3rem;
+}
+
+.panel-content .channel-page {
+  gap: 0;
+}
+
+.panel-content .dash-page {
+  gap: 0;
+}
+
+.panel-shell.is-dark .panel-content .roles-toolbar,
+.panel-shell.is-dark .panel-content .loc-toolbar,
+.panel-shell.is-dark .panel-content .ptype-toolbar,
+.panel-shell.is-dark .panel-content .cst-toolbar,
+.panel-shell.is-dark .panel-content .spr-toolbar,
+.panel-shell.is-dark .panel-content .staff-toolbar,
+.panel-shell.is-dark .panel-content .access-toolbar,
+.panel-shell.is-dark .panel-content .cat-toolbar,
+.panel-shell.is-dark .panel-content .stk-toolbar,
+.panel-shell.is-dark .panel-content .ord-toolbar,
+.panel-shell.is-dark .panel-content .ops-toolbar,
+.panel-shell.is-dark .panel-content .rs-header,
+.panel-shell.is-dark .panel-content .otk-toolbar,
+.panel-shell.is-dark .panel-content .pos-topbar,
+.panel-shell.is-dark .panel-content .channel-hero,
+.panel-shell.is-dark .panel-content .panel-page-header,
+.panel-shell.is-dark .panel-content .panel-list-head,
+.panel-shell.is-dark .panel-content .roles-grid,
+.panel-shell.is-dark .panel-content .loc-table-wrap,
+.panel-shell.is-dark .panel-content .ptype-table-wrap,
+.panel-shell.is-dark .panel-content .cst-table-wrap,
+.panel-shell.is-dark .panel-content .spr-table-wrap,
+.panel-shell.is-dark .panel-content .staff-list-card,
+.panel-shell.is-dark .panel-content .access-table-wrap,
+.panel-shell.is-dark .panel-content .cat-table-wrap,
+.panel-shell.is-dark .panel-content .stk-table-wrap,
+.panel-shell.is-dark .panel-content .ord-stats,
+.panel-shell.is-dark .panel-content .ord-table-wrap,
+.panel-shell.is-dark .panel-content .ops-summary,
+.panel-shell.is-dark .panel-content .ops-table-wrap,
+.panel-shell.is-dark .panel-content .rs-body,
+.panel-shell.is-dark .panel-content .otk-presets,
+.panel-shell.is-dark .panel-content .otk-list-wrap,
+.panel-shell.is-dark .panel-content .pos-body {
+  background: #111827;
+  border-color: #1f2937;
+  color: #e5e7eb;
+}
+
+.panel-content .loc-table th,
+.panel-content .ptype-table th,
+.panel-content .spr-table th,
+.panel-content .cst-table th,
+.panel-content .staff-table th,
+.panel-content .access-table th,
+.panel-content .cat-table th,
+.panel-content .stk-table th,
+.panel-content .ord-table th,
+.panel-content .ops-table th,
+.panel-content .otk-table th,
+.panel-content .otk-bills-table th,
+.panel-content .rs-table th,
+.panel-content .channel-table th,
+.panel-content .sup-table th,
+.panel-content .prod-table th,
+.panel-content .roles-table th {
+  padding-top: 0.38rem;
+  padding-bottom: 0.38rem;
+}
+
+.panel-content .loc-table td,
+.panel-content .ptype-table td,
+.panel-content .spr-table td,
+.panel-content .cst-table td,
+.panel-content .staff-table td,
+.panel-content .access-table td,
+.panel-content .cat-table td,
+.panel-content .stk-table td,
+.panel-content .ord-table td,
+.panel-content .ops-table td,
+.panel-content .otk-table td,
+.panel-content .otk-bills-table td,
+.panel-content .rs-table td,
+.panel-content .channel-table td,
+.panel-content .sup-table td,
+.panel-content .prod-table td,
+.panel-content .roles-table td {
+  padding-top: 0.42rem;
+  padding-bottom: 0.42rem;
+}
+
+.panel-content .cat-table-wrap,
+.panel-content .cat-grid,
+.panel-content .ops-table-wrap,
+.panel-content .ord-table-wrap,
+.panel-content .stk-table-wrap,
+.panel-content .rs-body,
+.panel-content .otk-body,
+.panel-content .loc-grid,
+.panel-content .ptype-grid,
+.panel-content .spr-grid,
+.panel-content .cst-grid,
+.panel-content .staff-grid {
+  padding-top: 0;
+}
+
+.panel-content .cat-table-wrap,
+.panel-content .ord-table-wrap {
+  padding: 0 !important;
+}
+
+.panel-content,
+.panel-content > *,
+.panel-content .roles-panel,
+.panel-content .loc-panel,
+.panel-content .ptype-panel,
+.panel-content .cst-panel,
+.panel-content .spr-panel,
+.panel-content .staff-panel,
+.panel-content .staff-list-card,
+.panel-content .access-panel,
+.panel-content .cat-panel,
+.panel-content .stk-panel,
+.panel-content .ord-panel,
+.panel-content .ops-panel,
+.panel-content .rs-panel,
+.panel-content .otk-panel,
+.panel-content .rs-body,
+.panel-content .otk-body,
+.panel-content .channel-page,
+.panel-content .sup-page,
+.panel-content .prod-panel {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.panel-content .loc-table-wrap,
+.panel-content .ptype-table-wrap,
+.panel-content .spr-table-wrap,
+.panel-content .cst-table-wrap,
+.panel-content .staff-table-wrap,
+.panel-content .access-table-wrap,
+.panel-content .cat-table-wrap,
+.panel-content .stk-table-wrap,
+.panel-content .ord-table-wrap,
+.panel-content .ops-table-wrap,
+.panel-content .otk-table-wrap,
+.panel-content .rs-table-wrap,
+.panel-content .channel-table-wrap,
+.panel-content .sup-table-wrap,
+.panel-content .prod-table-wrap,
+.panel-content .roles-table-wrap,
+.panel-content .rpt-table-wrap {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  height: auto;
+  /* sticky thead uses this wrap as scrollport — do not force overflow-y: visible */
+  -webkit-overflow-scrolling: touch;
+}
+
+.panel-content table {
+  width: 100%;
+  min-width: 100%;
+  max-width: none;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 0;
+}
+
+.panel-content table th,
+.panel-content table td {
+  border: 0;
+  border-bottom: 1px solid #eef2f7;
+  border-right: 1px solid #f1f5f9;
+  box-sizing: border-box;
+  vertical-align: middle;
+}
+
+/* Header positioning owned by panelTable.scss (static row — no sticky overlap) */
+.panel-content table thead th {
+  position: static;
+  background: #f8fafc;
+  box-sizing: border-box;
+}
+
+.panel-content table th:last-child,
+.panel-content table td:last-child {
+  border-right: 0;
+}
+
+.panel-content table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.panel-shell.is-dark .panel-content table,
+.panel-shell.is-dark .panel-content table th,
+.panel-shell.is-dark .panel-content table td {
+  border-color: #334155;
+}
+
+/* Kill outer page card gaps so headers sit flush with content area */
+.panel-content > *,
+.panel-content > * > .ops-panel,
+.panel-content > * > .ptype-panel,
+.panel-content > * > .access-panel,
+.panel-content > * > .staff-panel,
+.panel-content > * > .roles-panel,
+.panel-content > * > .loc-panel,
+.panel-content > * > .cst-panel,
+.panel-content > * > .spr-panel,
+.panel-content > * > .cat-panel,
+.panel-content > * > .stk-panel,
+.panel-content > * > .ord-panel,
+.panel-content > * > .rs-panel,
+.panel-content > * > .otk-panel,
+.panel-content > * > .pos-main {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+.panel-content > * {
+  margin-top: 0 !important;
+}

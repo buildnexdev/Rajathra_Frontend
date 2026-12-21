@@ -1,0 +1,37 @@
+.page-filter {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.page-filter-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
+  border: 1px solid #e2e8f0;
+  background: #fff;
+  color: #091f44;
+  border-radius: 999px;
+  padding: 0.28rem 0.62rem;
+  font-size: 0.74rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.page-filter-btn.is-on,
+.page-filter-btn:hover {
+  border-color: #fdba74;
+  background: #fff7ed;
+  color: #c2410c;
+}
+
+.page-filter-select {
+  border: 1px solid #e2e8f0;
+  border-radius: 999px;
+  padding: 0.26rem 0.55rem;
+  font-size: 0.74rem;
+  background: #fff;
+  color: #091f44;
+  max-width: 150px;
+}

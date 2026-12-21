@@ -1,0 +1,71 @@
+.history-page .ops-panel {
+  overflow: visible;
+}
+
+.history-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.history-table {
+  min-width: 1480px;
+}
+
+.history-source {
+  height: 34px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 0 0.6rem;
+  background: #fff;
+}
+
+.ops-drawer.is-history {
+  width: min(980px, 100%);
+}
+
+.history-totals {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+
+.history-totals div {
+  border: 1px solid #e8ecf4;
+  border-radius: 10px;
+  padding: 0.5rem 0.6rem;
+  background: #f8fafc;
+}
+
+.history-totals span {
+  display: block;
+  color: #64748b;
+  font-size: 0.74rem;
+}
+
+.history-totals strong {
+  color: #091f44;
+}
+
+.history-foot {
+  flex-wrap: wrap;
+}
+
+@media (max-width: 1100px) {
+  .history-summary {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .history-summary,
+  .history-totals {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .history-summary,
+  .history-totals {
+    grid-template-columns: 1fr;
+  }
+}

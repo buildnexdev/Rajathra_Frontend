@@ -1,0 +1,9 @@
+{
+  "installCommand": "rm -rf node_modules && npm install --include=dev",
+  "buildCommand": "node ./node_modules/vite/bin/vite.js build",
+  "framework": "vite",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

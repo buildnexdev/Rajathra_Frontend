@@ -1,0 +1,112 @@
+.exchanges-page .ops-panel {
+  overflow: visible;
+}
+
+.exchanges-table {
+  min-width: 1280px;
+}
+
+.exchanges-table th,
+.exchanges-table td {
+  white-space: nowrap;
+}
+
+.ops-drawer.is-exchange {
+  width: min(980px, 100%);
+}
+
+.exchange-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.exchange-grid,
+.exchange-view,
+.exchange-line-grid,
+.exchange-total {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.55rem;
+}
+
+.exchange-view div,
+.exchange-view-line,
+.exchange-line,
+.exchange-total div,
+.exchange-line-grid div {
+  border: 1px solid #e8ecf4;
+  border-radius: 10px;
+  padding: 0.5rem 0.6rem;
+  background: #f8fafc;
+}
+
+.exchange-view span,
+.exchange-view-line span,
+.exchange-note,
+.exchange-total span,
+.exchange-line-grid span {
+  display: block;
+  color: #64748b;
+  font-size: 0.74rem;
+}
+
+.exchange-view strong,
+.exchange-view-line strong,
+.exchange-total strong,
+.exchange-line-grid strong {
+  color: #091f44;
+}
+
+.exchange-note {
+  margin: 0;
+}
+
+.exchange-hits {
+  display: grid;
+  gap: 0.35rem;
+  max-height: 180px;
+  overflow: auto;
+}
+
+.exchange-hits button {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.6rem;
+  border: 1px solid #e8ecf4;
+  background: #fff;
+  border-radius: 10px;
+  padding: 0.5rem 0.65rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.exchange-hits span {
+  color: #64748b;
+  font-size: 0.76rem;
+}
+
+.exchange-line {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  background: #fff;
+}
+
+.exchange-line.is-on {
+  border-color: #f0d48a;
+  background: #fffaf0;
+}
+
+.exchange-total {
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+@media (max-width: 800px) {
+  .exchange-grid,
+  .exchange-view,
+  .exchange-line-grid,
+  .exchange-total {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,135 @@
+.nf-page {
+  min-height: calc(100dvh - 64px);
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+  background:
+    radial-gradient(ellipse at top, rgba(214, 180, 90, 0.18), transparent 50%),
+    linear-gradient(180deg, #f3f6fa, #e8eef6);
+}
+
+.nf-card {
+  width: min(480px, 100%);
+  text-align: center;
+  padding: 2rem 1.5rem 1.6rem;
+  border-radius: 20px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 18px 40px rgba(11, 31, 58, 0.1);
+  animation: nf-rise 0.45s ease;
+}
+
+.nf-visual {
+  position: relative;
+  width: 140px;
+  height: 140px;
+  margin: 0 auto 1.1rem;
+  display: grid;
+  place-items: center;
+}
+
+.nf-orbit {
+  position: absolute;
+  inset: 8px;
+  border-radius: 50%;
+  border: 2px dashed rgba(11, 31, 58, 0.2);
+  animation: nf-spin 10s linear infinite;
+}
+
+.nf-orbit.is-delay {
+  inset: 0;
+  border-style: solid;
+  border-color: transparent;
+  border-top-color: #d6b45a;
+  border-right-color: #0b1f3a;
+  animation-duration: 1.2s;
+}
+
+.nf-logo {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  z-index: 1;
+  animation: nf-float 2.4s ease-in-out infinite;
+}
+
+.nf-code {
+  position: absolute;
+  bottom: 0;
+  z-index: 2;
+  font-size: 1.6rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #0b1f3a;
+  background: linear-gradient(90deg, #0b1f3a, #d6b45a);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: nf-blink 2s ease-in-out infinite;
+}
+
+.nf-card h1 {
+  margin: 0 0 0.4rem;
+  font-size: 1.45rem;
+  color: #0b1f3a;
+}
+
+.nf-card p {
+  margin: 0 0 1.25rem;
+  color: #778399;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.nf-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  justify-content: center;
+}
+
+.nf-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  border-radius: 999px;
+  padding: 0.5rem 1rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-decoration: none;
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  color: #14243a;
+  cursor: pointer;
+}
+
+.nf-btn.primary {
+  background: #d6b45a;
+  border-color: #d6b45a;
+  color: #0b1f3a;
+}
+
+.nf-btn.navy {
+  background: #0b1f3a;
+  border-color: #0b1f3a;
+  color: #fff;
+}
+
+@keyframes nf-rise {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes nf-spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes nf-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes nf-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.55; }
+}

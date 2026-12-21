@@ -1,0 +1,268 @@
+.branch-page {
+  margin: 0;
+}
+
+.branch-page .loc-panel {
+  border-radius: 0.45rem;
+}
+
+.branch-page .loc-toolbar {
+  gap: 0.4rem;
+  padding: 0.4rem 0.5rem;
+}
+
+.branch-page .loc-hero {
+  gap: 0.45rem;
+}
+
+.branch-page .loc-hero-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  box-shadow: 0 6px 14px rgba(234, 88, 12, 0.22);
+}
+
+.branch-page .loc-hero-icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.branch-page .loc-hero h1 {
+  font-size: 1.05rem;
+  line-height: 1.15;
+}
+
+.branch-page .loc-hero p {
+  margin: 0.05rem 0 0;
+  font-size: 0.72rem;
+}
+
+.branch-page .loc-toolbar-actions {
+  gap: 0.32rem;
+}
+
+.branch-page .loc-search {
+  gap: 0.3rem;
+  padding: 0.26rem 0.55rem;
+  min-width: 190px;
+}
+
+.branch-page .loc-search input {
+  font-size: 0.74rem;
+}
+
+.branch-page .loc-search:focus-within {
+  box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.12);
+}
+
+.branch-page .loc-view-toggle button {
+  width: 30px;
+  height: 28px;
+}
+
+.branch-page .loc-btn-add {
+  gap: 0.28rem;
+  padding: 0.28rem 0.62rem;
+  font-size: 0.74rem;
+  box-shadow: 0 6px 12px rgba(15, 23, 42, 0.14);
+}
+
+.branch-page .loc-table {
+  font-size: 0.76rem;
+}
+
+.branch-page .loc-table th,
+.branch-page .loc-table td {
+  padding: 0.34rem 0.45rem;
+}
+
+.branch-page .loc-name-cell {
+  gap: 0.4rem;
+  min-width: 0;
+}
+
+.branch-page .loc-name-cell > div {
+  display: grid;
+  min-width: 0;
+}
+
+.branch-page .loc-name-cell strong {
+  font-size: 0.78rem;
+}
+
+.branch-page .loc-avatar {
+  width: 26px;
+  height: 26px;
+  font-size: 0.7rem;
+}
+
+.branch-page .loc-avatar.lg {
+  width: 34px;
+  height: 34px;
+  font-size: 0.85rem;
+}
+
+.branch-page .loc-slug {
+  display: flex;
+  margin: 0.08rem 0 0;
+  font-size: 0.68rem;
+}
+
+.branch-page .loc-desc {
+  font-size: 0.74rem;
+}
+
+.branch-page .loc-badge {
+  padding: 0.12rem 0.45rem;
+  font-size: 0.68rem;
+}
+
+.branch-page .icon-action,
+.branch-page .icon-action.edit {
+  width: 26px;
+  min-width: 26px;
+  height: 26px;
+  min-height: 26px;
+  padding: 0;
+  border-radius: 8px;
+}
+
+.branch-page .loc-grid {
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 0.4rem;
+  padding: 0.4rem;
+}
+
+.branch-page .loc-card {
+  border-radius: 0.7rem;
+  padding: 0.5rem 0.55rem 0.45rem;
+}
+
+.branch-page .loc-card-top {
+  align-items: center;
+}
+
+.branch-page .loc-card h3 {
+  margin: 0.32rem 0 0.08rem;
+  font-size: 0.84rem;
+  line-height: 1.2;
+}
+
+.branch-page .loc-card .loc-slug {
+  margin: 0;
+  font-size: 0.66rem;
+}
+
+.branch-page .loc-card-desc {
+  margin: 0.16rem 0 0.38rem;
+  font-size: 0.72rem;
+  min-height: 0;
+  line-height: 1.25;
+}
+
+.branch-page .loc-card-actions {
+  gap: 0.28rem;
+  align-items: center;
+}
+
+.branch-page .loc-empty,
+.branch-page .loc-loading {
+  padding: 1.1rem;
+  font-size: 0.8rem;
+}
+
+.branch-form .loc-offcanvas {
+  width: min(380px, 94vw);
+}
+
+.branch-form .loc-oc-head {
+  gap: 0.45rem;
+  padding: 0.5rem 0.6rem;
+}
+
+.branch-form .loc-oc-title {
+  gap: 0.45rem;
+}
+
+.branch-form .loc-oc-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+}
+
+.branch-form .loc-oc-title h2 {
+  font-size: 0.95rem;
+}
+
+.branch-form .loc-oc-title p {
+  margin: 0.05rem 0 0;
+  font-size: 0.7rem;
+}
+
+.branch-form .loc-oc-close {
+  width: 28px;
+  height: 28px;
+}
+
+.branch-form .loc-oc-body {
+  padding: 0.45rem 0.55rem 0.55rem;
+  gap: 0.32rem;
+}
+
+.branch-form .loc-form-grid {
+  gap: 0.4rem;
+}
+
+.branch-form .loc-oc-body label {
+  margin-bottom: 0.16rem;
+  font-size: 0.72rem;
+}
+
+.branch-form .loc-input {
+  border-radius: 8px;
+  padding: 0.28rem 0.48rem;
+  font-size: 0.76rem;
+  min-height: 30px;
+}
+
+.branch-form textarea.loc-input {
+  min-height: 52px;
+  resize: vertical;
+}
+
+.branch-form .loc-input:focus {
+  box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.12);
+}
+
+.branch-form .loc-active {
+  font-size: 0.78rem !important;
+}
+
+.branch-form .loc-oc-actions {
+  gap: 0.35rem;
+  margin-top: 0.15rem;
+}
+
+.branch-form .loc-btn {
+  border-radius: 8px;
+  padding: 0.34rem 0.65rem;
+  font-size: 0.76rem;
+}
+
+@media (max-width: 900px) {
+  .branch-page .loc-toolbar,
+  .branch-page .loc-toolbar-actions {
+    width: 100%;
+  }
+
+  .branch-page .loc-search {
+    min-width: 0;
+    flex: 1 1 100%;
+  }
+}
+
+@media (max-width: 860px) {
+  .branch-page {
+    margin: -0.85rem -0.75rem -1.1rem;
+  }
+}

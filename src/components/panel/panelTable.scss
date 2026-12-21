@@ -1,0 +1,572 @@
+/* Shared panel data tables — content-sized, no empty flex gaps */
+
+:root {
+  --pt-navy: #0b1f3a;
+  --pt-gold: #d6b45a;
+  --pt-border: #e5e7eb;
+  --pt-row: #eef2f7;
+  --pt-muted: #778399;
+  --pt-ink: #14243a;
+  --pt-head-h: 40px;
+}
+
+/* Do not stretch page children to 100% — that created empty white gaps */
+.panel-content {
+  display: block;
+}
+
+.panel-content > * {
+  min-width: 0;
+  max-width: 100%;
+  padding-bottom: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+.panel-content [class$='-page'],
+.panel-content .fn-page,
+.panel-content .sec-page,
+.panel-content .ops-page,
+.panel-content .rs-page {
+  padding-bottom: 0 !important;
+}
+
+.panel-content .ptype-panel,
+.panel-content .cat-panel,
+.panel-content .stk-panel,
+.panel-content .ord-panel,
+.panel-content .ops-panel,
+.panel-content .roles-panel,
+.panel-content .staff-panel,
+.panel-content .access-panel,
+.panel-content .loc-panel,
+.panel-content .cst-panel,
+.panel-content .spr-panel,
+.panel-content .fn-page,
+.panel-content .sec-page,
+.panel-content .rs-panel,
+.panel-content .otk-panel,
+.panel-content .pos-main,
+.panel-content .channel-page,
+.panel-content .sup-page,
+.panel-content .prod-panel {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: auto !important;
+  min-height: 0 !important;
+  flex: none !important;
+}
+
+/* Card hugs table + pagination — never grows into empty space */
+.panel-table-shell {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  flex: 0 0 auto !important;
+  align-self: stretch;
+  width: auto;
+  min-width: 0;
+  height: fit-content !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  margin: 0.5rem 0.65rem 0.65rem;
+  border: 1px solid var(--pt-border);
+  border-radius: 12px;
+  background: #fff;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+}
+
+.panel-table-shell > * {
+  flex: 0 0 auto !important;
+}
+
+.panel-table-shell > .access-hint {
+  flex: 0 0 auto !important;
+}
+
+/* Horizontal scroll only — height follows rows (no vertical flex gap) */
+.panel-table-shell > [class$='-table-wrap'],
+.panel-table-shell > .panel-table-scroll,
+.fn-table-wrap,
+.ops-table-wrap,
+.sec-table-wrap,
+.ptype-table-wrap,
+.cat-table-wrap,
+.stk-table-wrap,
+.ord-table-wrap,
+.staff-table-wrap,
+.roles-table-wrap,
+.access-table-wrap,
+.spr-table-wrap,
+.sup-table-wrap,
+.bn-table-wrap,
+.pm-table-wrap,
+.cp-table-wrap,
+.sh-table-wrap,
+.dl-table-wrap,
+.rr-table-wrap,
+.rv-table-wrap,
+.otk-table-wrap,
+.rs-table-wrap {
+  flex: 0 0 auto !important;
+  width: 100%;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  overflow-x: auto;
+  overflow-y: visible;
+  -webkit-overflow-scrolling: touch;
+  background: #fff;
+  border: 1px solid var(--pt-border);
+  border-radius: 12px;
+  margin: 0.5rem 0.65rem 0;
+  padding: 0 !important;
+}
+
+.panel-table-shell > [class$='-table-wrap'],
+.panel-table-shell > .panel-table-scroll {
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+}
+
+[class$='-table-wrap'] + .panel-table-footer,
+.fn-table-wrap + .panel-table-footer,
+.ops-table-wrap + .panel-table-footer,
+.sec-table-wrap + .panel-table-footer,
+.rs-table-wrap + .panel-table-footer {
+  margin: 0 0.65rem 0.65rem;
+  border-radius: 0 0 12px 12px;
+  border-top: 1px solid var(--pt-border);
+}
+
+[class$='-table-wrap']:has(+ .panel-table-footer),
+.fn-table-wrap:has(+ .panel-table-footer),
+.ops-table-wrap:has(+ .panel-table-footer),
+.sec-table-wrap:has(+ .panel-table-footer),
+.rs-table-wrap:has(+ .panel-table-footer) {
+  margin-bottom: 0;
+  border-bottom: 0;
+  border-radius: 12px 12px 0 0;
+}
+
+.fn-table,
+.ops-table,
+.sec-table,
+.ptype-table,
+.cat-table,
+.stk-table,
+.ord-table,
+.staff-table,
+.roles-table,
+.access-table,
+.spr-table,
+.sup-table,
+.bn-table,
+.pm-table,
+.cp-table,
+.sh-table,
+.dl-table,
+.rr-table,
+.rv-table,
+.rs-table,
+.otk-table-wrap table,
+.panel-table-shell table,
+[class$='-table-wrap'] > table {
+  width: 100% !important;
+  min-width: 640px;
+  max-width: none;
+  border-collapse: collapse !important;
+  border-spacing: 0;
+  table-layout: auto;
+  font-size: 0.82rem;
+  color: var(--pt-ink);
+}
+
+.panel-content .panel-table-shell table,
+.panel-content [class$='-table-wrap'] > table,
+.panel-content .fn-table,
+.panel-content .ops-table,
+.panel-content .sec-table,
+.panel-content .ptype-table,
+.panel-content .cat-table,
+.panel-content .stk-table,
+.panel-content .ord-table,
+.panel-content .access-table,
+.panel-content .staff-table,
+.panel-content .roles-table {
+  width: 100% !important;
+  min-width: 640px;
+  border-collapse: collapse !important;
+  border-spacing: 0 !important;
+  border: 0 !important;
+}
+
+.panel-content .panel-table-shell table th,
+.panel-content .panel-table-shell table td,
+.panel-content [class$='-table-wrap'] > table th,
+.panel-content [class$='-table-wrap'] > table td,
+.panel-content .access-table th,
+.panel-content .access-table td {
+  border: 0 !important;
+  border-bottom: 1px solid var(--pt-row) !important;
+  border-right: 1px solid #f1f5f9 !important;
+  box-sizing: border-box !important;
+}
+
+.panel-content .panel-table-shell thead th,
+.panel-content [class$='-table-wrap'] thead th,
+.panel-content .access-table thead th {
+  border-bottom: 1px solid var(--pt-border) !important;
+}
+
+.panel-content .panel-table-shell th:last-child,
+.panel-content .panel-table-shell td:last-child,
+.panel-content [class$='-table-wrap'] th:last-child,
+.panel-content [class$='-table-wrap'] td:last-child {
+  border-right: 0 !important;
+}
+
+.panel-content .panel-table-shell tbody tr:last-child td,
+.panel-content [class$='-table-wrap'] tbody tr:last-child td {
+  border-bottom: 0 !important;
+}
+
+/* Normal-flow header row — flush above first body row, no sticky gap/overlap */
+.fn-table thead th,
+.ops-table thead th,
+.sec-table thead th,
+.ptype-table thead th,
+.cat-table thead th,
+.stk-table thead th,
+.ord-table thead th,
+.staff-table thead th,
+.roles-table thead th,
+.access-table thead th,
+.spr-table thead th,
+.sup-table thead th,
+.bn-table thead th,
+.pm-table thead th,
+.cp-table thead th,
+.sh-table thead th,
+.dl-table thead th,
+.rr-table thead th,
+.rv-table thead th,
+.rs-table thead th,
+.otk-table-wrap thead th,
+.panel-table-shell thead th,
+.panel-content table thead th,
+[class$='-table-wrap'] thead th {
+  position: static !important;
+  top: auto !important;
+  z-index: auto;
+  height: auto !important;
+  min-height: var(--pt-head-h);
+  padding: 0.45rem 0.65rem !important;
+  background: #f8fafc !important;
+  color: #334155 !important;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  vertical-align: middle;
+  text-align: left;
+  line-height: 1.2;
+  overflow: hidden;
+  border-bottom: 1px solid var(--pt-border) !important;
+  border-right: 1px solid #eef2f7 !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+}
+
+.fn-table thead th:last-child,
+.ops-table thead th:last-child,
+.panel-content table thead th:last-child,
+[class$='-table-wrap'] thead th:last-child {
+  border-right: 0 !important;
+}
+
+.fn-table tbody td,
+.ops-table tbody td,
+.sec-table tbody td,
+.ptype-table tbody td,
+.cat-table tbody td,
+.stk-table tbody td,
+.ord-table tbody td,
+.staff-table tbody td,
+.roles-table tbody td,
+.access-table tbody td,
+.spr-table tbody td,
+.sup-table tbody td,
+.bn-table tbody td,
+.pm-table tbody td,
+.cp-table tbody td,
+.sh-table tbody td,
+.dl-table tbody td,
+.rr-table tbody td,
+.rv-table tbody td,
+.rs-table tbody td,
+.otk-table-wrap tbody td,
+.panel-content table tbody td,
+[class$='-table-wrap'] tbody td {
+  position: static;
+  z-index: auto;
+  padding: 0.45rem 0.65rem !important;
+  border-bottom: 1px solid var(--pt-row) !important;
+  border-right: 1px solid #f1f5f9 !important;
+  vertical-align: middle;
+  background: #fff;
+  box-sizing: border-box !important;
+}
+
+.fn-table tbody tr:last-child td,
+.ops-table tbody tr:last-child td,
+[class$='-table-wrap'] tbody tr:last-child td {
+  border-bottom: 0 !important;
+}
+
+.fn-table tbody td:last-child,
+.ops-table tbody td:last-child,
+[class$='-table-wrap'] tbody td:last-child {
+  border-right: 0 !important;
+}
+
+.fn-table tbody tr:hover td,
+.ops-table tbody tr:hover td,
+[class$='-table-wrap'] tbody tr:hover td {
+  background: #f8fafc;
+}
+
+.th-cell {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  white-space: nowrap;
+  max-width: 100%;
+}
+
+.th-cell svg {
+  flex-shrink: 0;
+}
+
+.panel-table-shell thead th:last-child,
+.panel-table-shell thead th:nth-last-child(2),
+.ptype-table thead th:nth-child(n + 4),
+.cat-table thead th:nth-child(n + 4),
+.access-table thead th:not(:first-child),
+.access-table tbody td:not(:first-child) {
+  text-align: center;
+}
+
+.access-table thead th:not(:first-child) .access-th-wrap,
+.access-table thead th:not(:first-child) .th-cell {
+  justify-content: center;
+  width: 100%;
+}
+
+.panel-table-footer {
+  position: static !important;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem 0.75rem;
+  margin: 0;
+  padding: 0.5rem 0.75rem;
+  border: 0;
+  border-top: 1px solid var(--pt-border);
+  border-radius: 0;
+  background: #fff;
+  flex: 0 0 auto !important;
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 0;
+}
+
+.panel-table-shell .panel-table-footer {
+  margin: 0;
+  border-top: 1px solid var(--pt-border);
+}
+
+.panel-table-footer-meta {
+  color: var(--pt-muted);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.panel-table-footer-meta strong {
+  color: var(--pt-ink);
+  font-weight: 700;
+}
+
+.panel-table-footer-controls {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.panel-table-footer-controls label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: var(--pt-muted);
+  font-size: 0.76rem;
+  font-weight: 600;
+  margin-right: 0.35rem;
+}
+
+.panel-table-footer-controls select {
+  border: 1px solid var(--pt-border);
+  border-radius: 8px;
+  padding: 0.28rem 0.55rem;
+  background: #fff;
+  color: var(--pt-ink);
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.panel-table-page-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2rem;
+  min-width: 32px;
+  height: 32px;
+  padding: 0 0.55rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--pt-ink);
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.panel-table-page-btn:hover:not(:disabled) {
+  background: #f1f5f9;
+}
+
+.panel-table-page-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.panel-table-page-btn.is-active {
+  background: var(--pt-navy);
+  border-color: var(--pt-navy);
+  color: #fff;
+}
+
+.panel-table-page-btn.is-nav {
+  border: 1px solid var(--pt-border);
+  background: #fff;
+  color: var(--pt-ink);
+  border-radius: 8px;
+  padding: 0 0.7rem;
+}
+
+.panel-table-page-btn.is-ellipsis {
+  min-width: 28px;
+  cursor: default;
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+.panel-content .fn-table-wrap,
+.panel-content .ops-table-wrap,
+.panel-content .sec-table-wrap,
+.panel-content .ptype-table-wrap,
+.panel-content .cat-table-wrap,
+.panel-content .stk-table-wrap,
+.panel-content .ord-table-wrap,
+.panel-content .staff-table-wrap,
+.panel-content .roles-table-wrap,
+.panel-content .access-table-wrap,
+.panel-content .loc-table-wrap,
+.panel-content .spr-table-wrap,
+.panel-content .cst-table-wrap,
+.panel-content .otk-table-wrap,
+.panel-content .rs-table-wrap {
+  height: auto !important;
+  max-height: none !important;
+  overflow-x: auto !important;
+  overflow-y: visible !important;
+}
+
+/* Stock frozen columns (horizontal only) */
+.stk-table thead th:first-child,
+.stk-table tbody td:first-child {
+  position: sticky !important;
+  left: 0 !important;
+  top: auto !important;
+  z-index: 3;
+}
+
+.stk-table thead th:first-child {
+  z-index: 5;
+  background: #f8fafc !important;
+}
+
+.stk-table thead th:last-child,
+.stk-table tbody td:last-child {
+  position: sticky !important;
+  right: 0 !important;
+  top: auto !important;
+  z-index: 3;
+}
+
+.stk-table thead th:last-child {
+  z-index: 5;
+  background: #f8fafc !important;
+}
+
+@media (max-width: 900px) {
+  .panel-table-shell {
+    margin: 0.4rem;
+  }
+
+  .fn-table-wrap,
+  .ops-table-wrap,
+  .sec-table-wrap,
+  .ptype-table-wrap,
+  .cat-table-wrap,
+  .stk-table-wrap,
+  .ord-table-wrap,
+  .staff-table-wrap,
+  .roles-table-wrap,
+  .access-table-wrap,
+  .spr-table-wrap,
+  .sup-table-wrap,
+  .bn-table-wrap,
+  .pm-table-wrap,
+  .cp-table-wrap,
+  .sh-table-wrap,
+  .dl-table-wrap,
+  .rr-table-wrap,
+  .rv-table-wrap,
+  .otk-table-wrap,
+  .rs-table-wrap {
+    margin: 0.4rem 0.4rem 0;
+    border-radius: 10px;
+  }
+
+  [class$='-table-wrap'] + .panel-table-footer,
+  .fn-table-wrap + .panel-table-footer {
+    margin-left: 0.4rem;
+    margin-right: 0.4rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .panel-table-footer {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.55rem;
+  }
+
+  .panel-table-footer-controls {
+    justify-content: space-between;
+  }
+}

@@ -1,0 +1,144 @@
+.sales-returns-page .ops-panel {
+  overflow: visible;
+}
+
+.sales-returns-table {
+  min-width: 1120px;
+}
+
+.sales-returns-table th,
+.sales-returns-table td {
+  white-space: nowrap;
+}
+
+.ops-drawer.is-return {
+  width: min(980px, 100%);
+}
+
+.sales-return-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.sales-return-grid,
+.sales-return-view {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.55rem;
+}
+
+.sales-return-view div,
+.sales-return-view-line,
+.sales-return-total {
+  border: 1px solid #e8ecf4;
+  border-radius: 10px;
+  padding: 0.5rem 0.6rem;
+  background: #f8fafc;
+}
+
+.sales-return-view span,
+.sales-return-view-line span,
+.sales-return-note,
+.sales-return-total span {
+  display: block;
+  color: #64748b;
+  font-size: 0.74rem;
+}
+
+.sales-return-view strong,
+.sales-return-view-line strong,
+.sales-return-total strong {
+  color: #091f44;
+}
+
+.sales-return-note {
+  margin: 0;
+}
+
+.sales-return-hits {
+  display: grid;
+  gap: 0.35rem;
+  max-height: 180px;
+  overflow: auto;
+}
+
+.sales-return-hits button {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.6rem;
+  border: 1px solid #e8ecf4;
+  background: #fff;
+  border-radius: 10px;
+  padding: 0.5rem 0.65rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.sales-return-hits span {
+  color: #64748b;
+  font-size: 0.76rem;
+}
+
+.sales-return-lines {
+  display: grid;
+  gap: 0.4rem;
+  overflow: auto;
+}
+
+.sales-return-line {
+  display: grid;
+  grid-template-columns: minmax(160px, 1.4fr) 110px 90px 84px 90px 110px 110px;
+  gap: 0.4rem;
+  align-items: center;
+  border: 1px solid #e8ecf4;
+  border-radius: 10px;
+  padding: 0.45rem 0.55rem;
+  background: #fff;
+  font-size: 0.76rem;
+  font-weight: 500;
+}
+
+.sales-return-line.is-head {
+  background: #f8fafc;
+  color: #64748b;
+  font-weight: 700;
+}
+
+.sales-return-line.is-on {
+  border-color: #f0d48a;
+  background: #fffaf0;
+}
+
+.sales-return-line span:first-child {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 0.4rem;
+  align-items: center;
+}
+
+.sales-return-line em {
+  grid-column: 2;
+  color: #64748b;
+  font-style: normal;
+  font-size: 0.7rem;
+}
+
+.sales-return-line input[type='checkbox'] {
+  width: auto;
+  grid-row: span 2;
+}
+
+.sales-return-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+@media (max-width: 800px) {
+  .sales-return-grid,
+  .sales-return-view,
+  .sales-return-line {
+    grid-template-columns: 1fr;
+  }
+}

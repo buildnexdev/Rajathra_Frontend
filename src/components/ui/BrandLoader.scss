@@ -1,0 +1,56 @@
+.brand-loader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.85rem;
+  padding: 1.5rem 1rem;
+  min-height: 140px;
+}
+
+.brand-loader.is-full {
+  min-height: min(52vh, 420px);
+}
+
+.brand-loader-ring {
+  position: relative;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+}
+
+.brand-loader-orbit {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 3px solid rgba(11, 31, 58, 0.12);
+  border-top-color: #0b1f3a;
+  border-right-color: #d6b45a;
+  animation: brand-spin 0.85s linear infinite;
+}
+
+.brand-loader-logo {
+  width: 58%;
+  height: 58%;
+  object-fit: contain;
+  border-radius: 50%;
+  animation: brand-pulse 1.4s ease-in-out infinite;
+  filter: drop-shadow(0 4px 10px rgba(11, 31, 58, 0.18));
+}
+
+.brand-loader-label {
+  margin: 0;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #14243a;
+  letter-spacing: 0.02em;
+}
+
+@keyframes brand-spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes brand-pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(0.94); opacity: 0.85; }
+}

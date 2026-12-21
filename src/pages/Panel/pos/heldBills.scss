@@ -1,0 +1,54 @@
+.held-bills-page .ops-panel {
+  overflow: visible;
+}
+
+.held-bills-table {
+  min-width: 980px;
+}
+
+.held-bills-table th,
+.held-bills-table td {
+  white-space: nowrap;
+}
+
+.held-bills-table td:nth-child(7) {
+  white-space: normal;
+  max-width: 180px;
+}
+
+.held-bill-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.45rem;
+}
+
+.held-bill-grid div,
+.held-bill-line {
+  border: 1px solid #e8ecf4;
+  border-radius: 10px;
+  padding: 0.5rem 0.6rem;
+  background: #f8fafc;
+}
+
+.held-bill-grid span,
+.held-bill-line span,
+.held-bill-note {
+  display: block;
+  color: #64748b;
+  font-size: 0.74rem;
+}
+
+.held-bill-grid strong,
+.held-bill-line strong {
+  color: #091f44;
+}
+
+.held-bill-note {
+  margin: 0;
+}
+
+@media (max-width: 700px) {
+  .held-bill-grid {
+    grid-template-columns: 1fr;
+  }
+}

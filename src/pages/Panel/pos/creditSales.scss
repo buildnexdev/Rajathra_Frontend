@@ -1,0 +1,123 @@
+.credit-page .ops-panel {
+  overflow: visible;
+}
+
+.credit-summary {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.credit-table {
+  min-width: 1100px;
+}
+
+.credit-filter {
+  border: 1px solid #e2e8f0;
+  border-radius: 999px;
+  padding: 0.35rem 0.7rem;
+  font: inherit;
+  color: #091f44;
+  background: #fff;
+}
+
+.ops-drawer.is-credit {
+  width: min(1080px, 100%);
+}
+
+.credit-form,
+.credit-block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.credit-grid,
+.credit-totals {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+
+.credit-block h3 {
+  margin: 0;
+  color: #091f44;
+  font-size: 0.92rem;
+}
+
+.credit-search {
+  min-width: 100%;
+  border-radius: 10px;
+}
+
+.credit-hits {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #e8ecf4;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.credit-hits button {
+  border: 0;
+  border-bottom: 1px solid #eef2f7;
+  background: #fff;
+  text-align: left;
+  padding: 0.55rem 0.7rem;
+  color: #091f44;
+  cursor: pointer;
+}
+
+.credit-items {
+  min-width: 860px;
+}
+
+.credit-items input {
+  width: 78px;
+}
+
+.credit-totals div {
+  border: 1px solid #e8ecf4;
+  border-radius: 10px;
+  padding: 0.5rem 0.6rem;
+  background: #f8fafc;
+}
+
+.credit-totals span,
+.credit-note {
+  display: block;
+  color: #64748b;
+  font-size: 0.74rem;
+}
+
+.credit-totals strong {
+  color: #091f44;
+}
+
+.credit-grand {
+  grid-column: 1 / -1;
+  background: #fff7ed !important;
+}
+
+.credit-note {
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .credit-summary,
+  .credit-grid,
+  .credit-totals {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .credit-summary,
+  .credit-grid,
+  .credit-totals {
+    grid-template-columns: 1fr;
+  }
+
+  .ops-drawer.is-credit {
+    width: 100%;
+  }
+}

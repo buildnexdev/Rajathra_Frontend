@@ -1,0 +1,86 @@
+.address-page .ops-panel {
+  overflow: visible;
+}
+
+.address-summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.address-table {
+  min-width: 1180px;
+}
+
+.ops-drawer.is-address {
+  width: min(760px, 100%);
+}
+
+.address-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.address-form h3 {
+  margin: 0.3rem 0 0;
+  color: #091f44;
+  font-size: 0.92rem;
+}
+
+.address-hits {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.address-hits button {
+  text-align: left;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  background: #fff;
+  padding: 0.45rem 0.6rem;
+}
+
+.address-check {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.address-totals {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+
+.address-totals div {
+  border: 1px solid #e8ecf4;
+  border-radius: 10px;
+  padding: 0.5rem 0.6rem;
+  background: #f8fafc;
+}
+
+.address-totals span,
+.address-note {
+  display: block;
+  color: #64748b;
+  font-size: 0.74rem;
+}
+
+.address-totals strong {
+  color: #091f44;
+}
+
+@media (max-width: 900px) {
+  .address-summary,
+  .address-totals {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .address-summary,
+  .address-totals {
+    grid-template-columns: 1fr;
+  }
+}

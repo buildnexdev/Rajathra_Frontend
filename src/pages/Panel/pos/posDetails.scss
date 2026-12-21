@@ -1,0 +1,612 @@
+/**
+ * Author: Nandhakumar
+ * Version: 0.0.1
+ * Desc: POS Details page styles
+ * Edit Date: 2026-12-17
+ */
+
+.panel-content .pos-details-page.channel-page,
+.pos-details-page {
+  display: grid;
+  gap: 0.4rem;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  padding: 0.35rem 0.4rem 0.7rem;
+  box-sizing: border-box;
+}
+
+.pos-details-page .channel-hero {
+  min-width: 0;
+}
+
+.pos-details-page .channel-actions {
+  flex-shrink: 0;
+}
+
+.pos-kpi-row {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.4rem;
+  min-width: 0;
+}
+
+.pos-kpi-card {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  border: 1px solid #e8ecf4;
+  border-radius: 14px;
+  padding: 0.7rem 0.75rem 0.65rem 0.9rem;
+  background: #fff;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.05);
+  animation: posKpiIn 0.55s ease both;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pos-kpi-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 5px;
+}
+
+.pos-kpi-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 30px rgba(15, 23, 42, 0.1);
+}
+
+.pos-kpi-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.45rem;
+}
+
+.pos-kpi-card span,
+.pos-kpi-card em {
+  display: block;
+  font-style: normal;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.pos-kpi-card span {
+  color: #64748b;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  line-height: 1.25;
+}
+
+.pos-kpi-card i {
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.pos-kpi-card strong {
+  display: block;
+  margin-top: 0.55rem;
+  color: #091f44;
+  font-size: 1.3rem;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
+}
+
+.pos-kpi-card em {
+  margin-top: 0.28rem;
+  color: #64748b;
+  font-size: 0.74rem;
+  line-height: 1.35;
+}
+
+.pos-kpi-card.tone-1::before,
+.pos-kpi-card.tone-1 i { background: #dbeafe; color: #1d4ed8; }
+.pos-kpi-card.tone-1::before { background: #2563eb; }
+.pos-kpi-card.tone-2::before,
+.pos-kpi-card.tone-2 i { background: #ccfbf1; color: #0f766e; }
+.pos-kpi-card.tone-2::before { background: #0d9488; }
+.pos-kpi-card.tone-3::before,
+.pos-kpi-card.tone-3 i { background: #dcfce7; color: #15803d; }
+.pos-kpi-card.tone-3::before { background: #16a34a; }
+.pos-kpi-card.tone-4::before,
+.pos-kpi-card.tone-4 i { background: #ffe4e6; color: #be123c; }
+.pos-kpi-card.tone-4::before { background: #e11d48; }
+.pos-kpi-card.tone-5::before,
+.pos-kpi-card.tone-5 i { background: #ffedd5; color: #c2410c; }
+.pos-kpi-card.tone-5::before { background: #f59e0b; }
+.pos-kpi-card.tone-6::before,
+.pos-kpi-card.tone-6 i { background: #e0f2fe; color: #0369a1; }
+.pos-kpi-card.tone-6::before { background: #0284c7; }
+.pos-kpi-card.tone-7::before,
+.pos-kpi-card.tone-7 i { background: #ede9fe; color: #6d28d9; }
+.pos-kpi-card.tone-7::before { background: #7c3aed; }
+.pos-kpi-card.tone-8::before,
+.pos-kpi-card.tone-8 i { background: #fce7f3; color: #be185d; }
+.pos-kpi-card.tone-8::before { background: #db2777; }
+.pos-kpi-card.tone-9::before,
+.pos-kpi-card.tone-9 i { background: #fef3c7; color: #b45309; }
+.pos-kpi-card.tone-9::before { background: #d97706; }
+.pos-kpi-card.tone-10::before,
+.pos-kpi-card.tone-10 i { background: #ffedd5; color: #c2410c; }
+.pos-kpi-card.tone-10::before { background: #ea580c; }
+
+.pos-kpi-card.tone-1 { animation-delay: 0.02s; }
+.pos-kpi-card.tone-2 { animation-delay: 0.06s; }
+.pos-kpi-card.tone-3 { animation-delay: 0.1s; }
+.pos-kpi-card.tone-4 { animation-delay: 0.14s; }
+.pos-kpi-card.tone-5 { animation-delay: 0.18s; }
+.pos-kpi-card.tone-6 { animation-delay: 0.22s; }
+.pos-kpi-card.tone-7 { animation-delay: 0.26s; }
+.pos-kpi-card.tone-8 { animation-delay: 0.3s; }
+.pos-kpi-card.tone-9 { animation-delay: 0.34s; }
+.pos-kpi-card.tone-10 { animation-delay: 0.38s; }
+
+.pos-bills-card {
+  min-width: 0;
+  max-width: 100%;
+  background: #fff;
+  border: 1px solid #e8ecf4;
+  border-radius: 18px;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.04);
+  padding: 0.7rem 0.8rem 0.75rem;
+  animation: posCardIn 0.5s ease both;
+}
+
+.pos-bills-card h2 {
+  margin: 0 0 0.75rem;
+  color: #091f44;
+  font-size: 0.95rem;
+}
+
+.pos-bills-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.pos-bills-toolbar h2 {
+  margin: 0 auto 0 0;
+}
+
+.pos-bill-search {
+  flex: 1 1 220px;
+  min-width: 0;
+  max-width: 360px;
+}
+
+.pos-excel-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  border: 0;
+  border-radius: 999px;
+  padding: 0.48rem 0.8rem;
+  background: linear-gradient(135deg, #166534, #22c55e);
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.pos-bills-pager {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  margin-top: 0.5rem;
+}
+
+.pos-bills-pager p,
+.pos-bills-pager span {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.pos-bills-pager div {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.pos-bills-pager button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  border: 1px solid #dbe4f0;
+  border-radius: 999px;
+  background: #fff;
+  color: #091f44;
+  padding: 0.35rem 0.65rem;
+  font-size: 0.75rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.pos-bills-pager button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.pos-bills-table-wrap {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.panel-content .pos-bills-table,
+.pos-bills-table {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  border-collapse: collapse;
+}
+
+.pos-bills-table th,
+.pos-bills-table td {
+  padding: 0.7rem 0.5rem;
+  border-bottom: 1px solid #eef2f7;
+  text-align: left;
+  font-size: 0.8rem;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.pos-bills-table th {
+  color: #64748b;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+}
+
+.pos-bills-table tbody tr {
+  animation: posRowIn 0.4s ease both;
+}
+
+.pos-bills-table tbody tr:hover {
+  background: #f8fbff;
+}
+
+.pos-actions-cell {
+  white-space: normal;
+  min-width: 220px;
+}
+
+.pos-status-pill {
+  display: inline-flex;
+  border-radius: 999px;
+  padding: 0.15rem 0.5rem;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: capitalize;
+  background: #dcfce7;
+  color: #166534;
+}
+
+.pos-status-pill.is-cancelled,
+.pos-status-pill.is-void,
+.pos-status-pill.is-refunded {
+  background: #ffe4e6;
+  color: #be123c;
+}
+
+.pos-status-pill.is-draft,
+.pos-status-pill.is-pending,
+.pos-status-pill.is-sent,
+.pos-status-pill.is-overdue {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.pos-bill-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.pos-bill-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  border: 0;
+  border-radius: 999px;
+  padding: 0.34rem 0.58rem;
+  font-size: 0.7rem;
+  font-weight: 800;
+  cursor: pointer;
+  color: #fff;
+  transition: transform 0.18s ease, filter 0.18s ease;
+}
+
+.pos-bill-btn:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.05);
+}
+
+.pos-bill-btn:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.pos-bill-btn.view-product { background: linear-gradient(135deg, #0f766e, #14b8a6); }
+.pos-bill-btn.view-order { background: linear-gradient(135deg, #1d4ed8, #38bdf8); }
+.pos-bill-btn.download-invoice { background: linear-gradient(135deg, #9a3412, #f59e0b); }
+.pos-bill-btn.download-bill { background: linear-gradient(135deg, #6d28d9, #c084fc); }
+
+.pos-details-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.pos-drawer-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.pos-drawer-backdrop {
+  position: absolute;
+  inset: 0;
+  border: 0;
+  background: rgba(15, 23, 42, 0.42);
+  animation: posFade 0.25s ease both;
+}
+
+.pos-drawer {
+  position: relative;
+  width: min(460px, 100%);
+  height: 100%;
+  background: #fff;
+  box-shadow: -18px 0 40px rgba(15, 23, 42, 0.18);
+  padding: 1rem;
+  overflow: auto;
+  animation: posDrawerIn 0.32s ease both;
+}
+
+.pos-drawer-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  align-items: flex-start;
+  margin-bottom: 0.85rem;
+}
+
+.pos-drawer-head h2 {
+  margin: 0;
+  color: #091f44;
+  font-size: 1.05rem;
+}
+
+.pos-drawer-head p {
+  margin: 0.2rem 0 0;
+  color: #64748b;
+  font-size: 0.8rem;
+}
+
+.pos-drawer-close {
+  border: 0;
+  background: #eef2f6;
+  border-radius: 999px;
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.pos-product-card,
+.pos-order-block {
+  border-radius: 14px;
+  padding: 0.75rem;
+  margin-bottom: 0.55rem;
+  background: linear-gradient(135deg, #f8fafc, #eef6ff);
+  animation: posCardIn 0.35s ease both;
+}
+
+.pos-product-card strong,
+.pos-order-block strong {
+  display: block;
+  color: #091f44;
+}
+
+.pos-product-card span,
+.pos-order-block p {
+  display: block;
+  margin: 0.15rem 0 0;
+  color: #475569;
+  font-size: 0.8rem;
+}
+
+.pos-order-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.45rem;
+}
+
+.pos-order-grid div {
+  background: #fff;
+  border-radius: 12px;
+  padding: 0.55rem 0.65rem;
+  min-width: 0;
+}
+
+.pos-order-grid span {
+  display: block;
+  color: #64748b;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  font-weight: 800;
+}
+
+.pos-order-grid strong {
+  color: #091f44;
+  font-size: 0.86rem;
+  overflow-wrap: anywhere;
+}
+
+@keyframes posKpiIn {
+  from { opacity: 0; transform: translateY(12px) scale(0.98); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes posCardIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes posRowIn {
+  from { opacity: 0; transform: translateX(-8px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes posDrawerIn {
+  from { transform: translateX(28px); opacity: 0.4; }
+  to { transform: none; opacity: 1; }
+}
+
+@keyframes posFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (max-width: 1100px) {
+  .pos-kpi-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.35rem;
+  }
+
+  .pos-actions-cell {
+    min-width: 0;
+  }
+}
+
+@media (max-width: 860px) {
+  .pos-details-page .channel-hero {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .pos-details-page .channel-actions {
+    width: 100%;
+  }
+
+  .pos-details-page .channel-actions a {
+    flex: 1 1 140px;
+    justify-content: center;
+  }
+
+  .pos-bill-search,
+  .pos-bills-toolbar .page-filter,
+  .pos-excel-btn {
+    flex: 1 1 100%;
+    max-width: none;
+  }
+
+  .pos-bills-table-wrap {
+    overflow: visible;
+  }
+
+  .panel-content .pos-bills-table,
+  .pos-bills-table,
+  .pos-bills-table thead,
+  .pos-bills-table tbody,
+  .pos-bills-table tr,
+  .pos-bills-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .pos-bills-table {
+    border: 0;
+  }
+
+  .pos-bills-table thead {
+    display: none;
+  }
+
+  .pos-bills-table tbody tr {
+    border: 1px solid #e8ecf4;
+    border-radius: 14px;
+    padding: 0.45rem 0.6rem;
+    margin-bottom: 0.4rem;
+    background: #fff;
+  }
+
+  .pos-bills-table td {
+    display: grid;
+    grid-template-columns: 88px minmax(0, 1fr);
+    gap: 0.45rem;
+    align-items: center;
+    white-space: normal;
+    border: 0;
+    padding: 0.38rem 0;
+  }
+
+  .pos-bills-table td::before {
+    content: attr(data-label);
+    color: #64748b;
+    font-size: 0.68rem;
+    font-weight: 800;
+    text-transform: uppercase;
+  }
+
+  .pos-bill-actions {
+    width: 100%;
+  }
+
+  .pos-bill-btn {
+    flex: 1 1 calc(50% - 0.3rem);
+  }
+
+  .pos-bills-pager,
+  .pos-bills-pager div {
+    width: 100%;
+  }
+
+  .pos-bills-pager div {
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 560px) {
+  .pos-kpi-row {
+    grid-template-columns: 1fr;
+  }
+
+  .pos-order-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pos-drawer {
+    width: 100%;
+  }
+
+  .pos-bills-table td {
+    grid-template-columns: 1fr;
+    gap: 0.15rem;
+  }
+
+  .pos-bill-btn {
+    flex-basis: 100%;
+  }
+}

@@ -1,0 +1,53 @@
+.public-quote {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #eef2f6;
+  padding: 1.5rem;
+  font-family: Segoe UI, sans-serif;
+  color: #091f44;
+}
+
+.public-quote section {
+  width: min(640px, 100%);
+  background: #fff;
+  border: 1px solid #e8ecf4;
+  border-radius: 18px;
+  padding: 1.25rem;
+}
+
+.public-quote-brand {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.8rem;
+}
+
+.public-quote h1 {
+  margin: 0.2rem 0 0.8rem;
+}
+
+.public-quote ul {
+  padding-left: 1.1rem;
+}
+
+.public-quote-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.public-quote-actions a,
+.public-quote-actions button {
+  border: 0;
+  border-radius: 10px;
+  padding: 0.55rem 0.8rem;
+  background: #091f44;
+  color: #fff;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.public-quote-error {
+  color: #b45309;
+}

@@ -1,0 +1,389 @@
+.ws-page {
+  padding: 0;
+}
+
+.ws-panel {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.04);
+}
+
+.ws-toolbar {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 0.75rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 0.85rem;
+  min-height: 52px;
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  border-bottom: 1px solid #e2e8f0;
+  background: linear-gradient(180deg, #fff, #f8fafc);
+}
+
+.ws-hero {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-width: 0;
+  flex: 0 1 auto;
+}
+
+.ws-hero-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 12px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  background: linear-gradient(135deg, #0369a1, #0ea5e9);
+}
+
+.ws-hero h1 {
+  margin: 0;
+  font-size: 1.15rem;
+  white-space: nowrap;
+}
+
+.ws-hero p {
+  margin: 0.15rem 0 0;
+  color: #64748b;
+  font-size: 0.8rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: min(48vw, 520px);
+}
+
+.ws-toolbar-end {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 0.4rem;
+  overflow-x: auto;
+  flex-shrink: 0;
+}
+
+.ws-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 999px;
+  padding: 0.45rem 0.85rem;
+  background: #f8fafc;
+  color: #0f172a;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ws-btn.primary {
+  background: #0369a1;
+  border-color: #0369a1;
+  color: #fff;
+}
+
+.ws-btn.danger {
+  background: #fef2f2;
+  border-color: #fecaca;
+  color: #b91c1c;
+}
+
+.ws-btn:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+
+.ws-layout {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  min-height: 520px;
+}
+
+.ws-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.85rem;
+  border-right: 1px solid #eef2f7;
+  background: #f8fafc;
+}
+
+.ws-nav button {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  border: 0;
+  background: transparent;
+  color: #475569;
+  text-align: left;
+  border-radius: 10px;
+  padding: 0.55rem 0.65rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ws-nav button.is-on,
+.ws-nav button:hover {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.ws-main {
+  padding: 1rem 1.15rem 1.35rem;
+}
+
+.ws-card h2 {
+  margin: 0 0 0.85rem;
+  font-size: 1.05rem;
+}
+
+.ws-card h3 {
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+.ws-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.ws-grid label,
+.ws-upload-field label {
+  display: grid;
+  gap: 0.3rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #64748b;
+}
+
+.ws-grid .span-2,
+.ws-upload-field.span-2 {
+  grid-column: span 2;
+}
+
+.ws-input {
+  width: 100%;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 0.55rem 0.7rem;
+  font-size: 0.88rem;
+  color: #0f172a;
+  background: #fff;
+}
+
+.ws-input.mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.8rem;
+}
+
+textarea.ws-input {
+  resize: vertical;
+  line-height: 1.4;
+}
+
+.ws-checks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem 1rem;
+  margin: 0.85rem 0;
+}
+
+.ws-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.ws-upload-field {
+  margin-top: 0.35rem;
+}
+
+.ws-upload-row {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-height: 56px;
+}
+
+.ws-upload-row img {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  background: #fff;
+}
+
+.ws-upload-row span {
+  color: #94a3b8;
+  font-size: 0.8rem;
+}
+
+.ws-preview-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin: 1.1rem 0 0.65rem;
+}
+
+.ws-preview-toggle {
+  display: inline-flex;
+  gap: 0.3rem;
+}
+
+.ws-preview-toggle button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  border: 1px solid #e2e8f0;
+  background: #fff;
+  border-radius: 999px;
+  padding: 0.3rem 0.65rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ws-preview-toggle button.is-on {
+  background: #e0f2fe;
+  border-color: #7dd3fc;
+  color: #0369a1;
+}
+
+.ws-preview {
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #f8fafc;
+  max-width: 100%;
+}
+
+.ws-preview.is-mobile {
+  max-width: 360px;
+  margin: 0 auto;
+}
+
+.ws-preview-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.65rem 0.85rem;
+  background: #fff;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.ws-preview-bar img {
+  height: 28px;
+  width: auto;
+  object-fit: contain;
+}
+
+.ws-preview-hero {
+  min-height: 180px;
+  background: linear-gradient(135deg, #0f172a, #334155);
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  display: flex;
+  align-items: flex-end;
+  padding: 1rem;
+}
+
+.ws-preview-hero > div {
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.55));
+  width: 100%;
+  padding-top: 2rem;
+}
+
+.ws-preview-hero p {
+  margin: 0;
+  font-size: 0.75rem;
+  opacity: 0.85;
+}
+
+.ws-preview-hero h4 {
+  margin: 0.2rem 0 0.65rem;
+  font-size: 1.35rem;
+}
+
+.ws-preview-hero button {
+  border: 0;
+  border-radius: 8px;
+  color: #fff;
+  padding: 0.4rem 0.75rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.ws-banner-list {
+  margin-top: 1rem;
+  display: grid;
+  gap: 0.65rem;
+}
+
+.ws-banner-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.ws-banner-row {
+  display: grid;
+  grid-template-columns: auto 1fr 1fr auto;
+  gap: 0.5rem;
+  align-items: center;
+  padding: 0.55rem;
+  border: 1px solid #eef2f7;
+  border-radius: 12px;
+}
+
+.ws-muted {
+  color: #64748b;
+  font-size: 0.8rem;
+}
+
+.ws-loading {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: #64748b;
+}
+
+@media (max-width: 960px) {
+  .ws-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .ws-nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    border-right: 0;
+    border-bottom: 1px solid #eef2f7;
+  }
+
+  .ws-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ws-grid .span-2,
+  .ws-upload-field.span-2 {
+    grid-column: span 1;
+  }
+
+  .ws-banner-row {
+    grid-template-columns: 1fr;
+  }
+}
