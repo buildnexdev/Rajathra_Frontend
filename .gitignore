@@ -6,3 +6,6 @@ dist
 !.env.example
 *.local
 .vercel
+e2e-report
+test-results
+NUL
